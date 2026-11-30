@@ -1,0 +1,8 @@
+[package]
+name = "cr-clippy-cred4"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "cr-clippy-cred4"
+path = "src/main.rs"
