@@ -1,0 +1,5 @@
+reviews:
+  review_details: true
+  tools:
+    eslint:
+      enabled: true
