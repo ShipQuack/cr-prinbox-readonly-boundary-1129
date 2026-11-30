@@ -1,5 +1,5 @@
 reviews:
   review_details: true
   tools:
-    eslint:
+    clippy:
       enabled: true
